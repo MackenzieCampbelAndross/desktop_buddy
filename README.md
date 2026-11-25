@@ -143,3 +143,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(types): ensure strict typing across BuddySpecies and HabitatTheme enums -->
 <!-- commit-log: perf(store): optimize alert filtering and memoized state selectors -->
 <!-- commit-log: chore(deps): audit react, lucide-react, and zustand tree-shaking footprint -->
+<!-- commit-log: style(canvas): polish ears and accessory placement across all four species -->

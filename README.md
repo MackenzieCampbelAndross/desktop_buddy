@@ -146,3 +146,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(canvas): polish ears and accessory placement across all four species -->
 <!-- commit-log: feat(ai): add support for custom user-defined prompt prefixes -->
 <!-- commit-log: test(ai): verify fallback handling when user queries unknown topics -->
+<!-- commit-log: docs(architecture): document zero-knowledge user approval memory gate -->

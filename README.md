@@ -151,3 +151,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: perf(canvas): pre-calculate habitat gradient stops on theme change -->
 <!-- commit-log: style(header): polish status badge indicators and glowing accents -->
 <!-- commit-log: fix(chat): ensure chat history auto-scroll triggers on new message receipt -->
+<!-- commit-log: docs(testing): update unit and integration test coverage summary matrix -->

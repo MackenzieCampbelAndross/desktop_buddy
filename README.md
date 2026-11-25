@@ -149,3 +149,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: docs(architecture): document zero-knowledge user approval memory gate -->
 <!-- commit-log: refactor(controls): clamp minimum energy decay to prevent negative values -->
 <!-- commit-log: perf(canvas): pre-calculate habitat gradient stops on theme change -->
+<!-- commit-log: style(header): polish status badge indicators and glowing accents -->

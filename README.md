@@ -145,3 +145,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(deps): audit react, lucide-react, and zustand tree-shaking footprint -->
 <!-- commit-log: style(canvas): polish ears and accessory placement across all four species -->
 <!-- commit-log: feat(ai): add support for custom user-defined prompt prefixes -->
+<!-- commit-log: test(ai): verify fallback handling when user queries unknown topics -->

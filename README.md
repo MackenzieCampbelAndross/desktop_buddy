@@ -141,3 +141,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(chat): enhance conversational speech bubble drop shadows and contrast -->
 <!-- commit-log: fix(widget): constrain floating widget drag coordinates within viewport bounds -->
 <!-- commit-log: refactor(types): ensure strict typing across BuddySpecies and HabitatTheme enums -->
+<!-- commit-log: perf(store): optimize alert filtering and memoized state selectors -->

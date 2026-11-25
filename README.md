@@ -135,3 +135,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: refactor(personality): optimize quote sampling using secure random indexes -->
 <!-- commit-log: perf(canvas): optimize requestAnimationFrame tick math for eye animations -->
 <!-- commit-log: style(controls): polish energy and fullness progress bar color ramps -->
+<!-- commit-log: fix(memory): trim leading and trailing punctuation from extracted preferences -->

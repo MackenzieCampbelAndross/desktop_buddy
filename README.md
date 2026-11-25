@@ -137,3 +137,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: style(controls): polish energy and fullness progress bar color ramps -->
 <!-- commit-log: fix(memory): trim leading and trailing punctuation from extracted preferences -->
 <!-- commit-log: feat(context): add Discord and gaming process activity classification -->
+<!-- commit-log: test(mood): verify hunger threshold properly shifts mood to bored -->

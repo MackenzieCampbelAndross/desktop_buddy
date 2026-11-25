@@ -155,3 +155,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
 <!-- commit-log: feat(ui): add tooltips to accessory selection cards in customization modal -->
 <!-- commit-log: test(integration): verify approved memory injection into AI conversation stream -->
+<!-- commit-log: docs(readme): add visual companion screenshot previews and usage guide -->

@@ -153,3 +153,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(chat): ensure chat history auto-scroll triggers on new message receipt -->
 <!-- commit-log: docs(testing): update unit and integration test coverage summary matrix -->
 <!-- commit-log: chore(lint): verify zero typescript compilation errors under strict mode -->
+<!-- commit-log: feat(ui): add tooltips to accessory selection cards in customization modal -->

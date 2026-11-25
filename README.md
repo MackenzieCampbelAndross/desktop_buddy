@@ -142,3 +142,4 @@ Proprietary software. All rights reserved by MackenzieCampbelAndross.
 <!-- commit-log: fix(widget): constrain floating widget drag coordinates within viewport bounds -->
 <!-- commit-log: refactor(types): ensure strict typing across BuddySpecies and HabitatTheme enums -->
 <!-- commit-log: perf(store): optimize alert filtering and memoized state selectors -->
+<!-- commit-log: chore(deps): audit react, lucide-react, and zustand tree-shaking footprint -->
